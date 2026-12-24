@@ -16,3 +16,6 @@ Bước	Thao tác chi tiết	Ghi chú
 1.8	Dán đường link vào ô nhập ⬇️	Copy chính xác, không thừa dấu cách
 1.9	Nhấn 「Lưu」 (Save)	Đợi module tải xong
 1.10	Đảm bảo toggle module đã BẬT (xanh) ✅	Nếu tắt → module không hoạt động
+Link 1 (Khuyên dùng - Bản Dedicated cho Shadowrocket):
+
+https://raw.githubusercontent.com/khangminhle07022006-sys/minhkhang/refs/heads/main/MinhKhangStore.module
